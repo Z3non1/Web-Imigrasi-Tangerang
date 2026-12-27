@@ -18,7 +18,7 @@ export default function SistemBAP() {
   
   // Simulasi Data Kuota BAP
   const [infoSistem] = useState({
-    tanggalHariIni: "11 Oktober 2026",
+    tanggalHariIni: "12 Oktober 2026",
     sisaKuotaHariIni: 0, // 0 = Habis (Merah), > 0 = Tersedia (Hijau)
     limitPerHari: 8,
     totalWaitingList: 24, 
